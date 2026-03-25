@@ -2,6 +2,9 @@
 
 This repository contains a modular configuration system for Counter-Strike 2, including sensitivity settings, binds, and custom chat macros.
 
+![bleh](images/bleh.jpg)
+
+
 ## How to configure autoexec.cfg
 The `autoexec.cfg` file is the main configuration file that sets your mouse sensitivity, video/audio preferences, and gameplay binds. 
 
@@ -18,6 +21,9 @@ The system uses a modular approach for chat macros managed by `chat_binds.cfg`. 
 3. Ensure all individual chat configuration files are placed inside the `chat binds` folder.
 4. You must add `exec chat_binds.cfg` to your `autoexec.cfg` or manually type `exec chat_binds.cfg` in the console for the modules to load.
 
+![monke lock in](images/monke%20lock%20in.jpg)
+
+
 ## Creating custom chat binds
 You can create your own cycling chat binds using the template in `chat binds/chat_binds_template.cfg`.
 
@@ -30,12 +36,18 @@ You can create your own cycling chat binds using the template in `chat binds/cha
 
 The template uses aliases to cycle through several messages each time the assigned key is pressed.
 
+![think](images/think.jpg)
+
+
 ## Rainbow HUD
 The `rainbow.cfg` file is a decorative script that changes your HUD color every time you move.
 
 - It works by rebinding the movement keys (W, A, S, D) to both trigger movement and a color-cycling alias.
 - To enable it, type `exec rainbow.cfg` in the game console.
 - To disable it and return to your standard movement binds, type `exec autoexec.cfg` in the console.
+
+![type shi](images/type%20shi.jpg)
+
 
 ## Author
 [Steam](https://steamcommunity.com/id/ketis1/)
